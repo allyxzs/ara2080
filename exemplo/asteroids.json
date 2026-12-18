@@ -1,0 +1,22 @@
+{
+ "asteroids": [
+  {
+   "name": "Example M-type",
+   "diameter_m": 150,
+   "density_kg_m3": 5100,
+   "metal_fraction": 0.5,
+   "water_fraction": 0.01,
+   "delta_v_km_s": 5.0,
+   "price_per_kg_usd": 900
+  },
+  {
+   "name": "Example C-type",
+   "diameter_m": 300,
+   "density_kg_m3": 1700,
+   "metal_fraction": 0.05,
+   "water_fraction": 0.18,
+   "delta_v_km_s": 5.4,
+   "price_per_kg_usd": 900
+  }
+ ]
+}
